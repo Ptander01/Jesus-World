@@ -184,6 +184,93 @@ svg.jw-radar { width: 100%; height: auto; display: block; overflow: visible; }
 /* Light theme: parchment glass/pill values come from tokens.css [data-theme=light] */
 [data-theme="light"] .jw-tip { box-shadow: 0 10px 34px rgba(60,50,30,.25); }
 
+/* ── Gospel Parallels matrix ── */
+.jw-inline-link {
+  color: var(--jw-accent);
+  text-decoration-color: color-mix(in srgb, var(--jw-accent) 45%, transparent);
+  text-underline-offset: 2px;
+}
+.jw-inline-link:hover { color: var(--jw-accent-lt); }
+
+.jw-par-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 18px;
+  font-family: var(--jw-body);
+  font-size: 13px;
+  color: var(--jw-muted);
+}
+.jw-par-stats b {
+  font-family: var(--jw-display);
+  font-variant-numeric: tabular-nums;
+  color: var(--jw-accent);
+  font-weight: 600;
+  margin-right: 3px;
+}
+
+.jw-par {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+  font-variant-numeric: tabular-nums;
+}
+.jw-par th,
+.jw-par td {
+  padding: 7px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--jw-border);
+  vertical-align: baseline;
+}
+.jw-par thead th {
+  position: sticky;
+  top: 0;
+  background: var(--jw-surface);
+  font-family: var(--jw-display);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--jw-accent);
+  border-bottom: 1px solid var(--jw-border-lt);
+  padding-top: 4px;
+  padding-bottom: 8px;
+}
+.jw-par-col { text-align: left; transition: opacity 0.25s ease; }
+.jw-par-col--dim { opacity: 0.32; }
+
+.jw-par-name {
+  font-family: var(--jw-serif);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--jw-cream);
+  white-space: nowrap;
+  padding-right: 18px;
+}
+tbody .jw-par-name { font-weight: 400; color: var(--jw-cream-dim); }
+
+.jw-par-cell {
+  font-family: var(--jw-display);
+  font-size: 12px;
+  letter-spacing: 0.3px;
+  color: var(--jw-cream-dim);
+  white-space: nowrap;
+  transition: opacity 0.25s ease, color 0.25s ease;
+}
+.jw-par-cell--has { color: var(--jw-cream); }
+.jw-par-cell--dim { opacity: 0.3; }
+.jw-par-empty { color: var(--jw-muted); opacity: 0.5; }
+
+tbody tr:hover .jw-par-name { color: var(--jw-accent-lt); }
+tbody tr:hover td.jw-par-cell--has { color: var(--jw-accent-lt); }
+
+.jw-par-note {
+  margin-top: 12px;
+  font-family: var(--jw-body);
+  font-size: 11px;
+  font-style: italic;
+  color: var(--jw-muted);
+}
+
 /* ── Narrow screens ──
    This file had no width query at all, so the charts page had never been laid
    out for a phone. Two things: claw back horizontal room (the card's 28px side
@@ -210,6 +297,12 @@ svg.jw-radar { width: 100%; height: auto; display: block; overflow: visible; }
   .jw-up-grid { grid-template-columns: 74px 1fr; gap: 10px; }
   .jw-up-bars, .jw-up-matrix { min-width: 236px; }
   .jw-up-glbl { font-size: 10px; letter-spacing: 0.5px; }
+
+  .jw-par { min-width: 460px; }
+  .jw-par th, .jw-par td { padding: 6px 8px; }
+  .jw-par-name { font-size: 13px; padding-right: 12px; }
+  .jw-par-cell { font-size: 11px; }
+  .jw-par-stats { font-size: 12px; gap: 6px 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

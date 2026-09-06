@@ -4,6 +4,7 @@ import CategoryPeriodHeatmap from "./CategoryPeriodHeatmap.jsx";
 import GospelAttestationUpSet from "./GospelAttestationUpSet.jsx";
 import MinistryDensityStream from "./MinistryDensityStream.jsx";
 import GospelSignatureRadar from "./GospelSignatureRadar.jsx";
+import GospelParallels from "./GospelParallels.jsx";
 import NavTabs from "./NavTabs.jsx";
 import ThemeToggle from "./ThemeToggle.jsx";
 import "../styles/visuals.css";
@@ -77,6 +78,7 @@ export default function VisualsDemo({ lens = "All", onLensChange, theme = "dark"
           <CategoryPeriodHeatmap filter={filter} />
           <MinistryDensityStream filter={filter} />
           <GospelAttestationUpSet filter={filter} />
+          <GospelParallels lens={lens} />
           <GospelSignatureRadar filter={radarFilter} isolate={isolate} />
         </div>
       </div>
