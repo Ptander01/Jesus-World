@@ -46,6 +46,16 @@ export const SOURCES = {
     by: 'Marty Solomon & Brent Billings',
     url: 'https://www.bemadiscipleship.com/episodes',
   },
+  bailey: {
+    tag: 'Bailey',
+    label: 'Jesus Through Middle Eastern Eyes',
+    by: 'Kenneth E. Bailey',
+  },
+  richardsOBrien: {
+    tag: 'Richards & O’Brien',
+    label: 'Misreading Scripture with Western Eyes',
+    by: 'E. Randolph Richards & Brandon J. O’Brien',
+  },
 }
 
 export const TOPICS = [
@@ -78,6 +88,16 @@ export const TOPICS = [
     format: 'study',
     accent: '#5F7EA8',
     sources: ['bema', 'feeStuart'],
+  },
+  {
+    slug: 'through-eastern-eyes',
+    group: 'how-to-read',
+    kind: 'Study · Culture',
+    name: 'Through Eastern Eyes',
+    hook: 'Honor, shame, patronage, the village — the unspoken world a first hearer read the Gospels inside.',
+    format: 'study',
+    accent: '#B25C43',
+    sources: ['bailey', 'richardsOBrien'],
   },
   {
     slug: 'how-we-got-the-gospels',
